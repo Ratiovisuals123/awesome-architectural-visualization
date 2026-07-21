@@ -53,6 +53,7 @@ with its landscape arm [Ratio Landscape](https://ratiolandscape.com). Contributi
 - [PromeAI](https://www.promeai.pro/) — Sketch-to-render and design-assist AI.
 - [Krea](https://www.krea.ai/) — Real-time AI image canvas.
 - [Magnific](https://magnific.ai/) — AI upscaler/enhancer widely used to add detail to renders.
+- [Maket AI](https://www.maket.ai/) — AI-assisted floor plans and early-stage design generation.
 
 ## AI Video & Reels (from stills)
 
@@ -89,6 +90,8 @@ with its landscape arm [Ratio Landscape](https://ratiolandscape.com). Contributi
 - [BlenderKit](https://www.blenderkit.com/) — In-Blender asset library.
 - [Evermotion](https://evermotion.org/) — Archinteriors/Archexteriors model collections.
 - [ambientCG](https://ambientcg.com/) — Free CC0 PBR materials.
+- [Kitbash3D](https://kitbash3d.com/) — High-detail 3D model kits for environments and cities.
+- [Sketchfab](https://sketchfab.com/) — Large marketplace and library of downloadable 3D models.
 
 ## Post-Production & Upscaling
 
