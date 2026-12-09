@@ -92,6 +92,7 @@ with its landscape arm [Ratio Landscape](https://ratiolandscape.com). Contributi
 - [ambientCG](https://ambientcg.com/) — Free CC0 PBR materials.
 - [Kitbash3D](https://kitbash3d.com/) — High-detail 3D model kits for environments and cities.
 - [Sketchfab](https://sketchfab.com/) — Large marketplace and library of downloadable 3D models.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) — Free CC0 1.0 library of 8,500+ downloadable GLB 3D models across 38 categories (no attribution or signup required), plus a Blender asset browser add-on.
 
 ## Post-Production & Upscaling
 
