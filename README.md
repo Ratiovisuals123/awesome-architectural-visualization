@@ -54,6 +54,7 @@ with its landscape arm [Ratio Landscape](https://ratiolandscape.com). Contributi
 - [Krea](https://www.krea.ai/) — Real-time AI image canvas.
 - [Magnific](https://magnific.ai/) — AI upscaler/enhancer widely used to add detail to renders.
 - [Maket AI](https://www.maket.ai/) — AI-assisted floor plans and early-stage design generation.
+- [Klarviz](https://klarviz.app/) — Upload a photo of any room or exterior; get a photorealistic AI before/after rendering of renovation concepts in seconds.
 
 ## AI Video & Reels (from stills)
 
