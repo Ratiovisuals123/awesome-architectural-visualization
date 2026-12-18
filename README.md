@@ -54,6 +54,8 @@ with its landscape arm [Ratio Landscape](https://ratiolandscape.com). Contributi
 - [Krea](https://www.krea.ai/) — Real-time AI image canvas.
 - [Magnific](https://magnific.ai/) — AI upscaler/enhancer widely used to add detail to renders.
 - [Maket AI](https://www.maket.ai/) — AI-assisted floor plans and early-stage design generation.
+- [GetRender](https://getrender.ai/) — All-in-one AI design studio for architecture, floor plans, interiors, and landscapes.
+- [AIArchGenerator](https://aiarchgenerator.com/) — AI architecture generator for exterior, interior, and landscape design concepts.
 
 ## AI Video & Reels (from stills)
 
